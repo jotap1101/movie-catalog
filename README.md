@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Catálogo de Filmes (TMDB API) 🎬
 
-## Getting Started
+Este é um projeto web desenvolvido com [Next.js](https://nextjs.org), React e TypeScript, construído com o objetivo de consumir a API do [The Movie Database (TMDB)](https://www.themoviedb.org/) para visualizar um catálogo de filmes.
 
-First, run the development server:
+## 🚀 Funcionalidades
+
+- Listagem de decofbertas e filmes em destaque.
+- Exibição em formato de cards detalhados contendo pôster, título e um sistema de classificação visual por estrelas.
+- Indicador de loading integrado da biblioteca `react-loading-indicators`.
+
+## 🛠️ Tecnologias Utilizadas
+
+- **[Next.js](https://nextjs.org/)** (com App Router)
+- **[React](https://reactjs.org/)**
+- **[TypeScript](https://www.typescriptlang.org/)**
+- **[Axios](https://axios-http.com/)** (Para integração e consumo da API Rest)
+- **[Sass (SCSS)](https://sass-lang.com/)** e **Tailwind CSS** (Estilização da interface)
+
+## ⚙️ Como executar o projeto localmente
+
+Certifique-se de ter o [Node.js](https://nodejs.org/) instalado em seu ambiente.
+
+1. Faça o clone deste repositório:
+
+```bash
+git clone https://github.com/jotap1101/tmdb-api-test-with-react-and-typescript.git
+```
+
+2. Acesse a pasta do diretório:
+
+```bash
+cd tmdb-api-test-with-react-and-typescript
+```
+
+3. Instale as dependências executando o comando da sua ferramenta de pacotes de preferência:
+
+```bash
+npm install
+# ou
+yarn install
+# ou
+pnpm install
+```
+
+4. Após a instalação, inicialize o servidor de desenvolvimento:
 
 ```bash
 npm run dev
-# or
+# ou
 yarn dev
-# or
+# ou
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Abra o link [http://localhost:3000](http://localhost:3000) no seu navegador para ver o projeto funcionando.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+> **⚠️ Nota de configuração:**
+> Não é necessário criar nem configurar nenhum arquivo `.env` local. A `API Key` do TMDB foi incluída e injetada diretamente de forma estática no arquivo do axios, a fim de simplificar e agilizar os testes iniciais na execução da aplicação.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📂 Estrutura do Projeto
 
-## Learn More
+Os arquivos principais estão concentrados dentro do diretório `src/`:
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `/src/app/`: Rotas raiz globais e o page layout do NextJS.
+- `/src/components/`: Componentes modulares, como a Navbar, o painel Movie-List, o Movie-Card isolado e as classificações por estrela (Star-Rating).
+- `/src/types/`: Interfaces e definições globais do TypeScript baseadas no retorno dos dados fornecido pelo TMDB.
